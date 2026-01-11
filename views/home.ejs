@@ -1,0 +1,59 @@
+<%- include('_navbar')  %> 
+
+<div class="hero-page container-fluid">
+    <div class="row">
+        <div class="col-sm-6 w d-flex flex-column justify-content-center align-items-center">
+            <div>
+                <h1 class="display-1 fw-bold text-red">Biryani</h1>
+                <h2 class="display-5 fw-bold ">It's not just a Food</h2>
+                <h2 class="display-5 fw-bold ">It's an</h2>
+                <h2 class="display-4 fw-bold text-red">Emotion.</h2>
+            </div>
+            <button class="btn mt-4 bg-green br-20"><h5 class="fw-600 mb-0 text-light">Order now!</h5></button>
+        </div>
+       
+        <div class="col-sm-6 hero-page-img d-flex justify-content-center align-items-center">   
+            <img class="img-fluid d-none d-sm-block" src="/images/biryani.png" alt="biryani">   
+        </div>
+    </div>
+</div>
+
+<div id="about" class="about-container container my-5">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="fw-bold text-center">About <span class="text-red">Us</span></h2>
+            <div class="about-content mt-4">
+                <h3>Health in Traditional Non-Vegetarianism</h3>
+                <h4>பாரம்பரிய அசைவத்தில் ஆரோகியம்</h4>
+                <p>உணவே மருந்து - Food is Medicine</p>
+                <p>In olden era food is the main source of medicine, especially meat consumption. Other than that we use spices like peeper seeds, original cinnamon, cardamom, cloves, Jeera, Fennel, Fenugreek, Mint and corriander leaves, shallots, tomatoes which are country made not hybrid and mainly cold pressed oils like sesame oil, groundnut oil, coconut oil for cooking and we also source original cow ghee from farmers as well. all these above mentioned ingredients are highly rich in medical values. We strictly follow not to use refined oils, vegetable oils, packaged ghee or oil products in any case.</p>
+                <p>We as a cloud kitchen serves traditional way of Non vegetarian food cooked without preservatives, flavouring agents with what is exactly required for a dish. Our main moto is to avoid cold storage products like storing meat, vegetables, curd and other items. Also we don't use any packaged products like masalas and plastic products in any form while cooking and as well as packaging purposes.</p>
+                <p>Non-vegetarian foods provide essential micro and macro nutrients like protein, vitamins, and minerals that are vital for a healthy diet.</p>
+
+                <h3>How do we cost cut?</h3>
+                <p>We as a kitchen directly source high quality country meats like velladu, naatukozhi, and fresh water fish from wholesale markets like sandhai and rural areas with people who grow goats and chicken in their farm. Fishes are sources from nearby fresh waters like lakes, rivers, ponds to get fresh meat without cold storage.</p>
+                <p>Also we do source all the required spices from wholesale markets and vegetables from uzhavar sandhai or central vegetable market of the respective city.</p>
+                <p>As a form of kitchen our main moto is to build take aways or deliveries directly with customers. We personally deliver food to the customers place. So we don't have much operating cost like rent, labour, electricity, maintainance and all. This is how we planned to cost cut.</p>
+
+                <h3>How are we going to promote?</h3>
+                <p>Initially we target our closed people's and let them know what we are doing amd from there we also target friends of friends circle to increase our customer base. It is an effective way to pull closed circle customers rather than pulling stranger customers. We planned to take customer name address and their Whats app number to keep them in our circle and we circulate broadcast messages daily about our menus and offers.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="menu" class="menu-container container">
+    <div class="row">
+
+        <div class="col-12">
+            <h2 class=" fw-bold  text-center">Our <span class="aromatic text-red">Aromatic</span> Menu</h2>
+        </div>
+
+        <div class="food-list my-5 d-flex justify-content-around flex-wrap">
+
+            <% for( food of foods ) { %>
+                <%- include('_food', food)  %>
+            <% } %>
+        </div>
+    </div>
+</div>
